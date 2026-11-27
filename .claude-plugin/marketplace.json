@@ -1,0 +1,17 @@
+{
+  "name": "videoboost-plugins",
+  "owner": {
+    "name": "株式会社 Maliddy",
+    "url": "https://video-boost.com"
+  },
+  "metadata": {
+    "description": "Plugins for Videoboost (動画ブースト), the AI video editor."
+  },
+  "plugins": [
+    {
+      "name": "videoboost",
+      "source": "./",
+      "description": "Edit, clip, recreate, generate and revise videos with Videoboost from Claude."
+    }
+  ]
+}
