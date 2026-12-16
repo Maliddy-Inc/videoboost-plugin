@@ -1,6 +1,6 @@
 {
   "name": "videoboost",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Edit your own footage into finished videos, cut highlight clips out of long videos, make new versions of a finished video (AI recreate), generate videos with AI without footage, and revise them, from Claude. Connects to Videoboost (動画ブースト).",
   "author": {
     "name": "株式会社 Maliddy",
